@@ -1,5 +1,5 @@
 // адрес воркера из worker/worker.js — после деплоя замени на свой
-const WORKER_URL = 'https:/steep-salad-d4f0.ghastling-main.workers.dev';
+const WORKER_URL = 'https://steep-salad-d4f0.ghastling-main.workers.dev/';
 const CHANNEL = 'd33blog';
 const CHANNEL_URL = 'https://t.me/d33blog';
 const REFRESH_MS = 60_000;
